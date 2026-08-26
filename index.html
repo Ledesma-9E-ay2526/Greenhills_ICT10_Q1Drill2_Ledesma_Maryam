@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- PyScript CSS -->
+        <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+<script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <title>Arithmetic Operators</title>
+</head>
+<body>
+    <form action="">
+        <input type="number" id="input1" placeholder="Enter first number">  
+        <input type="number" id="input2" placeholder="Enter second number"> <br>
+        <input type="button" py-click="adding_numbers" value="Add">
+        <input type="button" py-click="subtracting_numbers" value="Subtract">
+        <input type="button" py-click="multiplying_numbers" value="Multiply">
+        <input type="button" py-click="exponent_numbers" value="Exponent">
+        <input type="button" py-click="dividing_numbers" value="Divide">
+        <input type="button" py-click="floorDIV_numbers" value="Floor Divide">
+        <input type="button" py-click="remainder_numbers" value="Remainder">
+    </form>
+<div id="result" style="background-color: pink; color: black; font-size: 30px;"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
